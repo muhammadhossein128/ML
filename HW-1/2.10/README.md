@@ -3,7 +3,6 @@
 **Author:** Seyyed Mohammad Hossein Mahjour  
 **Course:** Graduate Machine Learning (Chapter 2: Concept Learning — Exercise 2.10)  
 **University:** Shahid Bahonar University of Kerman (SBUK)
-
 **Instructor:** Dr. Mahdi Eftekhari
 **TA:** M. H. Shamsipoor
 
