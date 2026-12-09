@@ -3,8 +3,8 @@
 **Author:** Seyyed Mohammad Hossein Mahjour  
 **Course:** Graduate Machine Learning (Chapter 2: Concept Learning — Exercise 2.10)  
 **University:** Shahid Bahonar University of Kerman (SBUK)
-**Instructor:** Dr. Mahdi Eftekhari
-**TA:** M. H. Shamsipoor
+ **Instructor:** Dr. Mahdi Eftekhari
+ **TA:** M. H. Shamsipoor
 
 This repository contains a modular Python implementation of the **FIND-S** concept learning algorithm from Chapter 2 of Tom M. Mitchell's *Machine Learning* (Exercise 2.10).
 
